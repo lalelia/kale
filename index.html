@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hbd kale!</title>
+
+    <link href="maincss.css" rel="stylesheet">
+    <link href="bodycss.css" rel="stylesheet">
+    <script src="mainjava.js" defer></script>
+
+</head>
+<body>
+
+    <div id="mainbox">
+
+        <h1>Happy birthday, Kale &#10084;</h1>
+        <p>enter the password to get the gift!</p>
+
+        <form onsubmit="checkInput(event)">
+            <label for="secretCode"></label>
+            <input type="text" id="secretCode" placeholder="its your pinned friend" required>
+            <button type="submit">enter</button>
+        </form>
+
+        <p id="errorMessage" style="color: rgb(240, 135, 135);"></p>
+    
+    </div>
+    
+</body>
+</html>

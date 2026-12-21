@@ -1,0 +1,252 @@
+@font-face {
+    font-family: 'Vanilla Caramel';
+    src: url('VanillaCaramel.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+#mainbox {
+    position: relative;
+    background-color: #c8efd28c;
+    backdrop-filter: blur(2.5px);
+    text-align: center;
+    padding-top: 70px;
+    height: 270px;
+    width: 570px;
+    margin-top: 115px;
+    border: 1px solid;
+    border-radius: 100px;
+}
+
+input, button {
+    background-color: rgb(175, 202, 234);
+    border: 2px white solid;
+    border-radius: 100px;
+    font-family: 'Vanilla Caramel', sans-serif;
+    color: #6294df;
+}
+
+p {
+    font-size: 30px;
+    -webkit-text-stroke: 0.6px rgb(255, 255, 255);
+}
+
+#mainbox, form, #secbox, .envelope, #letter4 {
+    animation: fadeInSlide 1.5s ease-out forwards;
+}
+
+@keyframes fadeInSlide {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Second HTML file */
+
+#secbox {
+    position: relative;
+    background-color: #c8efd28c;
+    backdrop-filter: blur(2.5px);
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 55px;
+    height: 270px;
+    width: 570px;
+    margin-top: 115px;
+    border: 1px solid;
+    border-radius: 100px;
+}
+
+#hart {
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.9s ease;
+    cursor: pointer;
+}
+
+#hart:hover {
+    transform: scale(2);
+    color: rgb(243, 243, 139);
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Third HTML File */
+
+#open {
+    text-align: center;
+    animation: fadeInSlide 1.5s ease-out forwards;
+    width: 150px;
+    height: 50px;
+    font-size: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    cursor: pointer;
+    transition: 0.5s ease;
+    padding: 14px 36px;
+    border: 0;
+    border-radius: 30px;
+}
+
+
+#envelope {
+    position: relative;
+    background-color: rgb(126, 171, 186);
+    height: 240px;
+    width: 360px;
+    margin-top: 250px;
+    border-radius: 8px;
+    box-shadow: 0 16px 36px #97fafa40;
+}
+
+.pocket {
+    position: absolute;
+    inset: 0;
+    background-color: rgb(156, 187, 234);
+    border-radius: 8px;
+    clip-path: polygon(0 0, 50% 55%, 100% 0, 100% 100%, 0 100%);
+    z-index: 2;
+}
+
+.flip {
+    position: absolute;
+    top: 0;
+    height: 60%;
+    width: 100%;
+    background-color: rgb(120, 154, 198);
+    clip-path: polygon(0 0, 100% 0, 50% 100%);
+    transform-origin: top;
+    z-index: 3;
+}
+
+.letter {
+    position: absolute;
+    left: 20px;
+    right: 20px;
+    top: 14px;
+    height: 150px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 6px;
+    padding: 24px 20px;
+    z-index: 1;
+    transition: ease 0.3s;
+    border: double rgb(139, 165, 195) 10px;
+}
+
+.seal {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 54px;
+    height: 54px;
+    margin: -27px 0 0 -27px;
+    border-radius: 50%;
+    background-color: rgb(155, 167, 225);
+    display: grid;
+    place-items: center;
+    font-size: 28px;
+    z-index: 4;
+    cursor: pointer;
+}
+
+
+.flip {
+    transition: transform 0.6s;
+}
+
+.seal {
+    transition: opacity 0.3s;
+}
+
+/*
+.open .flip {
+    transform: rotateX(180deg);
+    z-index: 0;
+}
+
+.open .seal {
+    opacity: 0;
+}
+
+.letter {
+    transition: transform 0.9s 0.5s;
+}
+*/
+
+#envelope:hover .letter {
+    transform: translateY(-70px) scale(1.0);
+}
+
+#envelope:hover .flip {
+    transform: rotateX(180deg);
+    z-index: 1;
+  }
+
+#envelope:hover .seal {
+    opacity: 0;
+}
+
+#text {
+    margin-top: 1px;
+    font-size: 15px;
+    -webkit-text-stroke: 0.6px rgb(255, 255, 255);
+    text-decoration: none;
+    color: #6385b9;
+}
+
+/* Fourth HTML File */
+
+#letter4 {
+    position: absolute;
+    height: 510px;
+    width: 500px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    z-index: 1;
+    border: double rgb(139, 165, 195) 10px;
+    margin-top: 10px;
+    text-align: left;
+}
+
+#text2 {
+    font-size: 18px;
+}
+
+span {
+    font-weight: bold;
+    margin-left: 350px;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}

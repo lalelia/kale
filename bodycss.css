@@ -1,0 +1,11 @@
+body {
+    background-image: url(bgpic.jpg);
+    background-size: cover;
+    background-color: rgb(144, 175, 146);
+    font-family: 'Vanilla Caramel', sans-serif;
+    place-items: center;
+    color: rgb(137, 181, 225);
+    -webkit-text-stroke: 0.01px rgb(255, 255, 255);
+    z-index: -1;
+    backdrop-filter: blur(2.0px);
+}
