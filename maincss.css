@@ -81,7 +81,7 @@ a {
     text-decoration: none;
 }
 
-#sec1{
+#sec1, h2 {
     color: rgb(137, 186, 141);
 }
 
