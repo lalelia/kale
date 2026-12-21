@@ -9,3 +9,7 @@ body {
     z-index: -1;
     backdrop-filter: blur(2.0px);
 }
+
+h1, h2 {
+    color: rgb(137, 186, 141);
+}
